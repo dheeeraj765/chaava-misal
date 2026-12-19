@@ -2,7 +2,7 @@
 Static site (HTML, CSS, a little JavaScript). No build step, no dependencies.
 
 ## Run locally
-    cd chaava-misal-website
+    cd chava-misal-website
     python3 -m http.server 8000    # open http://localhost:8000
 (or just open index.html in a browser)
 
