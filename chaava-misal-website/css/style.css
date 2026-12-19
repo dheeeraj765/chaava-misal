@@ -58,7 +58,7 @@ header.s{background:rgba(22,17,16,.96);box-shadow:0 6px 24px rgba(0,0,0,.35)}hea
 .hero .wrap>.rv.in:first-child>*{opacity:1;transform:none}
 .hero .wrap>.rv:first-child>:nth-child(2){transition-delay:.12s}.hero .wrap>.rv:first-child>:nth-child(3){transition-delay:.24s}.hero .wrap>.rv:first-child>:nth-child(4){transition-delay:.36s}
 .arch{position:relative;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 6px rgba(194,161,90,.08)}
-.seal{position:absolute;z-index:2;right:-10px;bottom:34px;width:92px;height:92px;border-radius:50%;background:var(--red);border:1px solid var(--gold);box-shadow:0 0 0 5px var(--char),0 10px 24px rgba(0,0,0,.5);display:grid;place-items:center}.seal img{width:62px;height:auto;aspect-ratio:auto;border-radius:0}
+.seal{position:absolute;z-index:2;right:-10px;bottom:34px;width:92px;height:92px;border-radius:50%;background:var(--red);border:1px solid var(--gold);box-shadow:0 0 0 5px var(--char),0 10px 24px rgba(0,0,0,.5);display:grid;place-items:center}.seal img{width:62px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
 .frame.rv img{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.65,0,.35,1)}.frame.rv.in img{clip-path:inset(0)}
 .frame{border:0;padding:0;box-shadow:14px 14px 0 -1px rgba(194,161,90,.55)}.frame img{aspect-ratio:4/5}
 .ivory h2::after,.sig h2::after,.visit h2::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:16px}
